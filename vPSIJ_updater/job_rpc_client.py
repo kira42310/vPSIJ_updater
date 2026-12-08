@@ -6,7 +6,7 @@ from . import updater_pb2_grpc
 
 def update():
   mode = argv[ 1 ]
-  if mode == 1:
+  if mode == "1":
     grpc_server = argv[ 2 ]
     secure = bool( int( argv[ 3 ] ) )
     response = argv[ 4 ]
