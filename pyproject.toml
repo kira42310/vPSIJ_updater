@@ -18,8 +18,8 @@ build-backend = "hatchling.build"
 
 [tool.hatch.build.hooks.protobuf]
 dependencies = ["hatch-protobuf"]
-proto_paths = ["vPSIJ_updater"]
-output_path = "vPSIJ_updater"
+#proto_paths = [""]
+#output_path = ""
 generate_grpc = true
 #generate_pyi = true
 
