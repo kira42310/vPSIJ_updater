@@ -18,7 +18,7 @@ build-backend = "hatchling.build"
 
 [tool.hatch.build.hooks.protobuf]
 dependencies = ["hatch-protobuf"]
-#proto_paths = [""]
+#proto_paths = ["protobuf"]
 #output_path = ""
 generate_grpc = true
 #generate_pyi = true
